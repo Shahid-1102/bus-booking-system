@@ -1,0 +1,1 @@
+const Payment = require('../api/models/payment.model');
